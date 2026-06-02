@@ -1,2 +1,2 @@
 # fastapi_yolo
-FastAPI YOLO 프로젝트입니다.
+Python FastAPI + React 객체 탐지 프로젝트
