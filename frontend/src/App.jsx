@@ -35,7 +35,7 @@ function App() {
     try {
       setLoading(true)
 
-      const response = await fetch("http://localhost:8000/detect", {
+      const response = await fetch("/api/detect", {
         method: "POST",
         body: formData
       })
